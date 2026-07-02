@@ -1,0 +1,6 @@
+@ITMS.Api_HostAddress = http://localhost:5156
+
+GET {{ITMS.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

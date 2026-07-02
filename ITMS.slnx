@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ITMS.Api/ITMS.Api.csproj" />
+    <Project Path="src/ITMS.Application/ITMS.Application.csproj" />
+    <Project Path="src/ITMS.Domain/ITMS.Domain.csproj" />
+    <Project Path="src/ITMS.Infrastructure/ITMS.Infrastructure.csproj" />
+    <Project Path="src/ITMS.Scanner/ITMS.Scanner.csproj" />
+  </Folder>
+</Solution>
